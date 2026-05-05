@@ -14,6 +14,7 @@ spec:
     spec:
       containers:
       - name: dev-container
-        image: <todo>
+        # Replace YOUR_ACTUAL_PROJECT_ID_HERE with your real Project ID
+        image: europe-west1-docker.pkg.dev/YOUR_ACTUAL_PROJECT_ID_HERE/my-repository/hello-cloudbuild-dev:v1.0
         ports:
         - containerPort: 8080
